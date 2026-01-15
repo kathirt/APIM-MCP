@@ -1,0 +1,18 @@
+{
+  "servers": {
+    "azure-apim-products": {
+      "type": "http",
+      "url": "https://apimmcp-apim-dev.azure-api.net/mcp",
+      "headers": {
+        "Ocp-Apim-Subscription-Key": "80b6a6a2a02147b5b5c2f06c92bbd096"
+      }
+    },
+    "azure-apim-native": {
+      "type": "sse",
+      "url": "https://apimmcp-apim-dev.azure-api.net/product-catalog-mcp-server/mcp",
+      "headers": {
+        "Ocp-Apim-Subscription-Key": "80b6a6a2a02147b5b5c2f06c92bbd096"
+      }
+    }
+  }
+}
