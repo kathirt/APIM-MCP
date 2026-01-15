@@ -1,0 +1,1 @@
+{"properties":{"format":"rawxml","value":"<policies>    <inbound>        <base />        <set-backend-service base-url=\"https://apimmcp-api-dev.azurewebsites.net/api/mcp\" />    </inbound>    <backend>        <base />    </backend>    <outbound>        <base />    </outbound>    <on-error>        <base />    </on-error></policies>"}}

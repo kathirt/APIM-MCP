@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+        "azure-apim-mcp": {
+            "url": "https://<your-apim-name>.azure-api.net/mcp",
+            "transport": "http",
+            "headers": {
+                "Ocp-Apim-Subscription-Key": "<your-subscription-key>",
+                "Content-Type": "application/json"
+            },
+            "description": "Azure APIM exposed as MCP Server for product catalog management"
+        }
+    }
+}

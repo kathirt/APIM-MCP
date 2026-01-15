@@ -1,0 +1,6 @@
+{
+    "properties": {
+        "format": "rawxml",
+        "value": "<policies><inbound><base /><set-backend-service base-url=\"https://apimmcp-func-dev.azurewebsites.net/api/mcp\" /><set-header name=\"x-functions-key\" exists-action=\"override\"><value>{{FunctionAppKey}}</value></set-header></inbound><backend><base /></backend><outbound><base /></outbound><on-error><base /></on-error></policies>"
+    }
+}

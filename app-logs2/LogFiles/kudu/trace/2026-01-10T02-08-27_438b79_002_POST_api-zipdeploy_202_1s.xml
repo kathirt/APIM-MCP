@@ -1,0 +1,17 @@
+<step title="Incoming Request" date="2026-01-10T02:08:27.452" instance="438b79" url="/api/zipdeploy?isAsync=true" method="POST" type="request" pid="831,1,5" Accept="*/*" Host="apimmcp-api-dev.scm.azurewebsites.net" User-Agent="AZURECLI/2.81.0 (MSI)" Accept-Encoding="gzip, deflate" Authorization="Bea..." Cache-Control="no-cache" Content-Type="application/octet-stream" Content-Length="6577989" x-ms-client-request-id="2ba86b90-edc9-11f0-b66f-b03cdcf9182e" x-ms-artifact-checksum="40e892ae82e843054b96cad3e011033c92a45b1682d077ef8b4a761f268feca7" X-ARR-LOG-ID="2ba86b90-edc9-11f0-b66f-b03cdcf9182e" CLIENT-IP="131.107.174.227:47780" X-SITE-DEPLOYMENT-ID="apimmcp-api-dev" WAS-DEFAULT-HOSTNAME="apimmcp-api-dev.scm.azurewebsites.net" X-Forwarded-Proto="https" X-AppService-Proto="https" X-Forwarded-TlsVersion="1.3" X-WAWS-Unencoded-URL="/api/zipdeploy?isAsync=true" X-Client-IP="131.107.174.227" X-Client-Port="47780" >
+  <step title="ZipPushDeploy" date="2026-01-10T02:08:28.241" >
+    <step title="ZipDeploy. Extract zip." date="2026-01-10T02:08:28.256" /><!-- duration: 7ms -->
+    <step title="None repository commit" date="2026-01-10T02:08:28.272" >
+      <step title="Commit id: a4795cf6-1bd7-45ea-a064-9fc671949bcb" date="2026-01-10T02:08:28.278" Message="N/A" AuthorName="N/A" AuthorEmail="N/A" /><!-- duration: 5ms -->
+    </step><!-- duration: 15ms -->
+    <step title="Starting PushDeployAsync" date="2026-01-10T02:08:28.293" /><!-- duration: 5ms -->
+    <step title="Writing artifact to /tmp/zipdeploy/52ce2f6a-71e6-4528-909a-ab678b7874b9.zip" date="2026-01-10T02:08:28.318" >
+      <step title="Writing multipart request body to /tmp/zipdeploy/52ce2f6a-71e6-4528-909a-ab678b7874b9.zip" date="2026-01-10T02:08:28.323" /><!-- duration: 5ms -->
+    </step><!-- duration: 266ms -->
+    <step title="Start deployment in the background" date="2026-01-10T02:08:28.602" >
+      <step title="Acquiring Deployment Lock" date="2026-01-10T02:08:28.636" /><!-- duration: 13ms -->
+      <step title="Acquired Deployment Lock" date="2026-01-10T02:08:28.708" /><!-- duration: 12ms -->
+    </step><!-- duration: 277ms -->
+  </step><!-- duration: 649ms -->
+  <step title="Outgoing response" date="2026-01-10T02:08:28.911" type="response" statusCode="202" statusText="Accepted" /><!-- duration: 6ms -->
+</step><!-- duration: 1484ms -->

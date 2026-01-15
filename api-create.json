@@ -1,0 +1,1 @@
+{"properties":{"description":"Model Context Protocol Server API","subscriptionRequired":true,"serviceUrl":"https://apimmcp-api-dev.azurewebsites.net/api/mcp","protocols":["https"],"path":"mcp","displayName":"MCP Server"}}

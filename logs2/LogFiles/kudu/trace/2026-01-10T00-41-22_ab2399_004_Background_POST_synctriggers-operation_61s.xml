@@ -1,0 +1,8 @@
+<step title="BackgroundTrace" date="2026-01-10T00:41:22.515" instance="ab2399" url="synctriggers-operation" method="POST" >
+  <step title="Updating shutdown sentinel last write time" date="2026-01-10T00:41:22.609" SemaphoreCount="6" /><!-- duration: 31ms -->
+  <step title="Delaying &apos;00:01:00&apos; for Functions site to restart." date="2026-01-10T00:41:22.656" /><!-- duration: 0ms -->
+  <step title="Begin HttpPost https://apimmcp-func-dev.azurewebsites.net/admin/host/synctriggers, x-ms-request-id: 8eba41aa-9643-45de-8d11-4d3f65e77600" date="2026-01-10T00:42:22.778" /><!-- duration: 50ms -->
+  <step title="End HttpPost, status: OK" date="2026-01-10T00:42:23.526" /><!-- duration: 16ms -->
+  <step title="Syncing function triggers by calling the functions runtime site successful." date="2026-01-10T00:42:23.542" /><!-- duration: 16ms -->
+  <step title="Deleting shutdown sentinel file" date="2026-01-10T00:42:23.573" SemaphoreCount="8" /><!-- duration: 0ms -->
+</step><!-- duration: 61074ms -->

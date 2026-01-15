@@ -1,0 +1,3 @@
+<step title="Startup Request" date="2026-01-10T00:40:21.905" instance="ab2399" url="/api/settings" method="GET" type="request" pid="6784,2,7" ScmType="None" >
+  <step title="Cleanup Xml Logs" date="2026-01-10T00:40:21.935" /><!-- duration: 50ms -->
+</step><!-- duration: 91ms -->

@@ -1,0 +1,32 @@
+<step title="BackgroundTrace" date="2026-01-10T02:08:28.610" instance="438b79" url="/api/zipdeploy" method="POST" >
+  <step title="Creating temporary deployment - FetchDeploymentManager" date="2026-01-10T02:08:28.738" /><!-- duration: 12ms -->
+  <step title="Creating temporary deployment" date="2026-01-10T02:08:28.789" /><!-- duration: 84ms -->
+  <step title="Performing fetch based deployment" date="2026-01-10T02:08:28.973" >
+    <step title="Cleaning up temp folders from previous zip deployments and extracting pushed zip file /tmp/zipdeploy/52ce2f6a-71e6-4528-909a-ab678b7874b9.zip (6.27 MB) to /tmp/zipdeploy/extracted" date="2026-01-10T02:08:30.366" >
+      <step title="ChmodRecursive Process exited with total time taken in ms: 99" date="2026-01-10T02:08:32.175" /><!-- duration: 7ms -->
+    </step><!-- duration: 1821ms -->
+    <step title="Deployment timer started" date="2026-01-10T02:08:34.201" >
+      <step title="DeploymentManager.Deploy(id:a4795cf6-1bd7-45ea-a064-9fc671949bcb)" date="2026-01-10T02:08:34.206" >
+        <step title="Collecting changeset information" date="2026-01-10T02:08:34.222" /><!-- duration: 117ms -->
+        <step title="Updating submodules" date="2026-01-10T02:08:34.347" /><!-- duration: 1143ms -->
+        <step title="Determining deployment builder" date="2026-01-10T02:08:35.747" >
+          <step title="Builder is BasicBuilder" date="2026-01-10T02:08:35.761" /><!-- duration: 6ms -->
+        </step><!-- duration: 25ms -->
+        <step title="PreDeployment: context.CleanOutputPath False" date="2026-01-10T02:08:35.824" >
+          <step title="PreDeployment: context.OutputPath /home/site/wwwroot" date="2026-01-10T02:08:35.979" >
+            <step title="Building" date="2026-01-10T02:08:36.140" >
+              <step title="Executing external process" date="2026-01-10T02:08:36.739" type="process" path="starter.sh" arguments="/opt/Kudu/Scripts/absoluteTar.sh /tmp/zipdeploy/extracted/node_modules /tmp/zipdeploy/extracted/node_modules.tar.gz" /><!-- duration: 4780ms -->
+              <step title="Executing external process" date="2026-01-10T02:08:41.805" type="process" path="starter.sh" arguments="/opt/Kudu/Scripts/parallel_rsync.sh /tmp/zipdeploy/extracted /home/site/wwwroot 8 /tmp/ False True node_modules " /><!-- duration: 4588ms -->
+              <step title="Triggering recycle (preview mode disabled)." date="2026-01-10T02:08:47.269" /><!-- duration: 5ms -->
+              <step title="Modified file to trigger a restart of the app container." date="2026-01-10T02:08:47.329" /><!-- duration: 6ms -->
+              <step title="Skip function trigger and logicapp sync because function is not enabled." date="2026-01-10T02:08:47.348" /><!-- duration: 12ms -->
+            </step><!-- duration: 12332ms -->
+          </step><!-- duration: 12587ms -->
+          <step title="Cleaning up temp files" date="2026-01-10T02:08:48.572" /><!-- duration: 12ms -->
+          <step title="Cleaning up temp files" date="2026-01-10T02:08:48.642" /><!-- duration: 553ms -->
+          <step title="Reloading status file with latest updates" date="2026-01-10T02:08:49.425" >
+            <step title="WebHooksManager.PublishEventAsync: PostDeployment" date="2026-01-10T02:08:49.585" /><!-- duration: 463ms -->
+          </step><!-- duration: 723ms -->
+          <step title="Cleaning up temporary deployment - fetch deployment was successful" date="2026-01-10T02:08:50.217" /><!-- duration: 41ms -->
+        </step><!-- duration: 14643ms -->
+      </step><!-- duration: 16403ms -->

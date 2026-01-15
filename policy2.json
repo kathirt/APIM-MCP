@@ -1,0 +1,1 @@
+{"properties":{"format":"rawxml","value":"<policies><inbound><base /><rewrite-uri template=\"/api/mcp\" copy-unmatched-params=\"false\" /></inbound><backend><base /></backend><outbound><base /></outbound><on-error><base /></on-error></policies>"}}

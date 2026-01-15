@@ -1,0 +1,22 @@
+{
+  "name": "apim-mcp-backend-functions",
+  "version": "1.0.0",
+  "description": "Azure Functions backend for APIM MCP Demo",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "clean": "rimraf dist",
+    "prestart": "npm run clean && npm run build",
+    "start": "func start",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.x",
+    "typescript": "^5.4.0",
+    "rimraf": "^5.0.5"
+  }
+}

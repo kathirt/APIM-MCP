@@ -1,0 +1,181 @@
+{
+    "$schema": "https://json.schemastore.org/http-client-request.json",
+    "variables": {
+        "apimUrl": "https://your-apim.azure-api.net/mcp",
+        "subscriptionKey": "your-subscription-key"
+    },
+    "requests": [
+        {
+            "name": "Initialize MCP",
+            "method": "POST",
+            "url": "{{apimUrl}}",
+            "headers": {
+                "Content-Type": "application/json",
+                "Ocp-Apim-Subscription-Key": "{{subscriptionKey}}"
+            },
+            "body": {
+                "jsonrpc": "2.0",
+                "method": "initialize",
+                "params": {
+                    "protocolVersion": "2024-11-05",
+                    "capabilities": {},
+                    "clientInfo": {
+                        "name": "http-client",
+                        "version": "1.0.0"
+                    }
+                },
+                "id": "1"
+            }
+        },
+        {
+            "name": "List Tools",
+            "method": "POST",
+            "url": "{{apimUrl}}",
+            "headers": {
+                "Content-Type": "application/json",
+                "Ocp-Apim-Subscription-Key": "{{subscriptionKey}}"
+            },
+            "body": {
+                "jsonrpc": "2.0",
+                "method": "tools/list",
+                "id": "2"
+            }
+        },
+        {
+            "name": "Get All Products",
+            "method": "POST",
+            "url": "{{apimUrl}}",
+            "headers": {
+                "Content-Type": "application/json",
+                "Ocp-Apim-Subscription-Key": "{{subscriptionKey}}"
+            },
+            "body": {
+                "jsonrpc": "2.0",
+                "method": "tools/call",
+                "params": {
+                    "name": "get_products",
+                    "arguments": {}
+                },
+                "id": "3"
+            }
+        },
+        {
+            "name": "Get Products by Category",
+            "method": "POST",
+            "url": "{{apimUrl}}",
+            "headers": {
+                "Content-Type": "application/json",
+                "Ocp-Apim-Subscription-Key": "{{subscriptionKey}}"
+            },
+            "body": {
+                "jsonrpc": "2.0",
+                "method": "tools/call",
+                "params": {
+                    "name": "get_products",
+                    "arguments": {
+                        "category": "electronics"
+                    }
+                },
+                "id": "4"
+            }
+        },
+        {
+            "name": "Search Products",
+            "method": "POST",
+            "url": "{{apimUrl}}",
+            "headers": {
+                "Content-Type": "application/json",
+                "Ocp-Apim-Subscription-Key": "{{subscriptionKey}}"
+            },
+            "body": {
+                "jsonrpc": "2.0",
+                "method": "tools/call",
+                "params": {
+                    "name": "search_products",
+                    "arguments": {
+                        "query": "smart",
+                        "maxResults": 5
+                    }
+                },
+                "id": "5"
+            }
+        },
+        {
+            "name": "Get Product by ID",
+            "method": "POST",
+            "url": "{{apimUrl}}",
+            "headers": {
+                "Content-Type": "application/json",
+                "Ocp-Apim-Subscription-Key": "{{subscriptionKey}}"
+            },
+            "body": {
+                "jsonrpc": "2.0",
+                "method": "tools/call",
+                "params": {
+                    "name": "get_product",
+                    "arguments": {
+                        "productId": "prod-001"
+                    }
+                },
+                "id": "6"
+            }
+        },
+        {
+            "name": "Create Order",
+            "method": "POST",
+            "url": "{{apimUrl}}",
+            "headers": {
+                "Content-Type": "application/json",
+                "Ocp-Apim-Subscription-Key": "{{subscriptionKey}}"
+            },
+            "body": {
+                "jsonrpc": "2.0",
+                "method": "tools/call",
+                "params": {
+                    "name": "create_order",
+                    "arguments": {
+                        "productId": "prod-002",
+                        "quantity": 3
+                    }
+                },
+                "id": "7"
+            }
+        },
+        {
+            "name": "Get Orders",
+            "method": "POST",
+            "url": "{{apimUrl}}",
+            "headers": {
+                "Content-Type": "application/json",
+                "Ocp-Apim-Subscription-Key": "{{subscriptionKey}}"
+            },
+            "body": {
+                "jsonrpc": "2.0",
+                "method": "tools/call",
+                "params": {
+                    "name": "get_orders",
+                    "arguments": {}
+                },
+                "id": "8"
+            }
+        },
+        {
+            "name": "Check Health",
+            "method": "POST",
+            "url": "{{apimUrl}}",
+            "headers": {
+                "Content-Type": "application/json",
+                "Ocp-Apim-Subscription-Key": "{{subscriptionKey}}"
+            },
+            "body": {
+                "jsonrpc": "2.0",
+                "method": "tools/call",
+                "params": {
+                    "name": "check_health",
+                    "arguments": {}
+                },
+                "id": "9"
+            }
+        }
+    ]
+}

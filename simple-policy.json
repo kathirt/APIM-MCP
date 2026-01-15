@@ -1,0 +1,6 @@
+{
+  "properties": {
+    "value": "<policies>\n    <inbound>\n        <base />\n        <set-backend-service base-url=\"https://apimmcp-func-dev.azurewebsites.net\" />\n        <set-header name=\"x-functions-key\" exists-action=\"override\">\n            <value>{{FunctionAppKey}}</value>\n        </set-header>\n    </inbound>\n    <backend>\n        <base />\n    </backend>\n    <outbound>\n        <base />\n    </outbound>\n    <on-error>\n        <base />\n    </on-error>\n</policies>",
+    "format": "xml"
+  }
+}
